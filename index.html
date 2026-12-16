@@ -21,7 +21,6 @@ body{margin:0;
     #ffffff fixed;
   color:var(--txt);font-family:var(--sans);font-size:14px;line-height:1.45;-webkit-font-smoothing:antialiased}
 
-/* ---------- top bar ---------- */
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
   padding:12px 20px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.88);backdrop-filter:blur(8px);
   position:sticky;top:0;z-index:40;box-shadow:0 1px 0 rgba(15,30,61,.04)}
@@ -33,7 +32,6 @@ body{margin:0;
 .brand-sub{font-size:11px;color:var(--dim);letter-spacing:.3px}
 .toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 
-/* ---------- buttons ---------- */
 .btn{font:inherit;font-size:12.5px;font-weight:600;padding:8px 13px;border-radius:9px;cursor:pointer;
   border:1px solid rgba(29,78,216,.35);background:linear-gradient(180deg,rgba(29,78,216,.14),rgba(29,78,216,.06));
   color:#1e3a8a;transition:.15s}
@@ -46,7 +44,6 @@ body{margin:0;
 .btn-ok{border-color:#6ee7b7;background:#ecfdf5;color:#047857}
 .btn-warn{border-color:#fcd34d;background:#fffbeb;color:#b45309}
 
-/* ---------- shell ---------- */
 .shell{display:grid;grid-template-columns:216px 1fr;min-height:calc(100vh - 63px)}
 .sidenav{border-right:1px solid var(--line);padding:16px 10px;display:flex;flex-direction:column;gap:4px;
   background:rgba(255,255,255,.55)}
@@ -57,7 +54,6 @@ body{margin:0;
 .navitem .ni{font-size:13px;width:18px;text-align:center;opacity:.9}
 .main{padding:22px 26px 60px;max-width:1500px;width:100%}
 
-/* ---------- typography ---------- */
 h1{font-size:19px;margin:0 0 4px;letter-spacing:.2px;color:#0b1730}
 h2{font-size:14px;margin:0 0 12px;letter-spacing:.4px;text-transform:uppercase;color:var(--muted);font-weight:700}
 h3{font-size:14px;margin:0 0 10px}
@@ -65,7 +61,6 @@ p{color:var(--muted);margin:0 0 10px}
 .lede{color:var(--dim);font-size:12.5px;margin-bottom:18px}
 .mono{font-family:var(--mono)}
 
-/* ---------- cards / grids ---------- */
 .card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);
   border-radius:14px;padding:16px 18px;box-shadow:0 10px 30px -22px rgba(15,30,61,.18)}
 .card + .card{margin-top:16px}
@@ -86,7 +81,6 @@ p{color:var(--muted);margin:0 0 10px}
 .kpi.warn .k-val{color:var(--warn)}
 .kpi.bad .k-val{color:var(--bad)}
 
-/* ---------- tables ---------- */
 .tw{overflow-x:auto;border-radius:10px;border:1px solid var(--line);background:#ffffff}
 table{width:100%;border-collapse:collapse;font-size:12.5px}
 th{text-align:left;padding:9px 11px;background:#f1f5fb;color:var(--muted);
@@ -97,7 +91,6 @@ tr:last-child td{border-bottom:0}
 tbody tr:hover{background:rgba(29,78,216,.04)}
 .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
 
-/* ---------- badges ---------- */
 .badge{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;letter-spacing:.4px;
   padding:3px 8px;border-radius:999px;border:1px solid;text-transform:uppercase;white-space:nowrap}
 .b-active{color:#047857;border-color:#6ee7b7;background:#ecfdf5}
@@ -109,7 +102,6 @@ tbody tr:hover{background:rgba(29,78,216,.04)}
 .chip{font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--line2);color:var(--muted);white-space:nowrap;background:#ffffff}
 .chip-ok{color:#047857;border-color:#6ee7b7;background:#ecfdf5}
 
-/* ---------- forms ---------- */
 label.fld{display:flex;flex-direction:column;gap:5px;font-size:11px;letter-spacing:.5px;
   text-transform:uppercase;color:var(--dim);font-weight:700}
 input,select,textarea{font:inherit;font-size:13px;padding:8px 10px;border-radius:8px;background:#ffffff;
@@ -119,7 +111,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 
 @media(max-width:980px){.formgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.formgrid{grid-template-columns:1fr}}
 
-/* ---------- modal ---------- */
 .mb{position:fixed;inset:0;background:rgba(15,30,61,.45);backdrop-filter:blur(3px);
   display:grid;place-items:center;z-index:90;padding:20px}
 .md{width:min(520px,100%);background:linear-gradient(180deg,var(--panel),var(--panel2));
@@ -129,7 +120,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 
 .md-desc{font-size:12.5px;color:var(--dim);margin:0}
 .md-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:4px}
 
-/* ---------- toast ---------- */
 .toast{position:fixed;right:20px;bottom:20px;padding:11px 16px;border-radius:10px;font-size:12.5px;font-weight:600;
   background:#ffffff;border:1px solid var(--line2);color:var(--txt);opacity:0;transform:translateY(12px);
   transition:.22s;pointer-events:none;z-index:120;max-width:340px;box-shadow:0 8px 24px rgba(15,30,61,.15)}
@@ -137,13 +127,13 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 
 .toast.ok{border-color:#6ee7b7;color:#047857}
 .toast.bad{border-color:#fca5a5;color:#b91c1c}
 
-/* ---------- misc ---------- */
 .hint{font-size:11.5px;color:var(--dim);margin-top:10px;line-height:1.5}
 .spark{display:block;width:100%;height:auto}
 .alert{display:flex;gap:9px;padding:10px 12px;border-radius:9px;font-size:12px;border:1px solid;
   background:#fef2f2;border-color:#fca5a5;color:#b91c1c;margin-top:10px}
 .alert.warn{background:#fffbeb;border-color:#fcd34d;color:#b45309}
 .alert.ok{background:#ecfdf5;border-color:#6ee7b7;color:#047857}
+.alert.info{background:#eff6ff;border-color:#93c5fd;color:#1d4ed8}
 .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .spread{justify-content:space-between}
 .sec{margin-bottom:18px}
@@ -187,12 +177,11 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 
    Persistence : browser localStorage (Firebase declined)
    ========================================================= */
 
-const KEY = "stratatrial.v2";
+const KEY = "stratatrial.v3";
 const ARMCOLORS = ["#1d4ed8","#7c3aed","#059669","#d97706","#dc2626","#0891b2","#be123c"];
 const THEME_DARK  = {grid:"#e2e8f0",axis:"#94a3b8",text:"#334155",sub:"#64748b",bg:"#ffffff"};
 const THEME_LIGHT = {grid:"#e2e8f0",axis:"#94a3b8",text:"#334155",sub:"#64748b",bg:"#ffffff"};
 
-/* ---------- tiny utilities ---------- */
 const $  = (s,r=document)=>r.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const uid = p => p+"_"+Math.random().toString(36).slice(2,9);
@@ -200,8 +189,8 @@ const today = ()=> new Date().toISOString().slice(0,10);
 const nowISO = ()=> new Date().toISOString();
 const fmt = (n,d=1)=> Number.isFinite(n) ? n.toFixed(d) : "—";
 const pct = (n,d=1)=> Number.isFinite(n) ? (n*100).toFixed(d)+"%" : "—";
+const capitalize = s => { s=String(s||""); return s.charAt(0).toUpperCase()+s.slice(1); };
 
-/* ---------- deterministic RNG ---------- */
 let _seed = 987654321;
 function srand(s){ _seed = (s>>>0) || 1; }
 function rnd(){ _seed = (_seed*1664525 + 1013904223) >>> 0; return (_seed + 0.5) / 4294967296; }
@@ -211,7 +200,6 @@ function rnorm(){
 }
 function rexp(lambda){ let u=0; while(u<=0) u=rnd(); return -Math.log(u)/lambda; }
 
-/* ---------- gamma / beta sampling ---------- */
 function gammaSample(k){
   if(k < 1) return gammaSample(k+1) * Math.pow(rnd(), 1/k);
   const d = k - 1/3, c = 1/Math.sqrt(9*d);
@@ -230,7 +218,6 @@ function betaSample(a,b){
   return x/(x+y);
 }
 
-/* ---------- normal distribution helpers ---------- */
 function normPdf(x){ return 0.3989422804014327 * Math.exp(-x*x/2); }
 function normCdf(x){
   const t = 1/(1 + 0.2316419*Math.abs(x));
@@ -244,9 +231,29 @@ function normInv(p){
   return (lo+hi)/2;
 }
 
-/* ---------- state ---------- */
+/* =========================================================
+   STATE
+   ========================================================= */
 let S = null;
 let currentView = "protocol";
+
+function defaultConsentSections(){
+  return [
+    {heading:"Study title", body:"Adaptive Multi-Arm Platform Study in Advanced Solid Tumours (STRATA-001)"},
+    {heading:"Introduction", body:"You are being invited to take part in a research study. Before you decide whether to take part, it is important that you understand why the research is being done and what it will involve. Please read this information carefully and discuss it with others if you wish. Ask us if there is anything that is not clear or if you would like more information."},
+    {heading:"What is the purpose of the study?", body:"This study evaluates multiple experimental anti-cancer therapies against a concurrent shared control arm in adults with advanced solid tumours. The study uses a response-adaptive randomisation design, which means the probability of being assigned to a given arm may change as information accumulates."},
+    {heading:"Why have I been invited?", body:"You have been invited because you have a confirmed diagnosis of an advanced solid tumour and meet the eligibility criteria for this study."},
+    {heading:"What will happen if I take part?", body:"If you agree, you will be randomly assigned to one of the study arms. You will receive the assigned treatment according to the schedule in the protocol. You will attend scheduled study visits, undergo clinical assessments, blood tests and imaging. Your treating team will collect information about your disease, treatment and any side effects."},
+    {heading:"What are the possible risks?", body:"All treatments may cause side effects. Risks are graded using CTCAE v5.0 and are monitored throughout the study. Common risks include fatigue, nausea, changes in blood counts, liver enzyme changes, and rash. Serious risks are uncommon but may include infection, cardiac effects and thromboembolic events. Your study team will discuss the specific risks of your assigned treatment with you."},
+    {heading:"What are the possible benefits?", body:"You may not receive any direct benefit from taking part. Your participation may help others by contributing to knowledge about these treatments."},
+    {heading:"Will my information be kept confidential?", body:"All information collected about you will be kept strictly confidential. Data will be pseudonymised and stored in a secure system. Only the study team and authorised monitors will have access. Regulatory authorities may inspect records for audit."},
+    {heading:"Do I have to take part?", body:"No. Taking part is entirely voluntary. If you decide not to take part, your standard care will not be affected in any way."},
+    {heading:"Can I withdraw later?", body:"Yes. You can withdraw at any time without giving a reason. Data already collected may still be used in the analysis as permitted by regulation."},
+    {heading:"What if something goes wrong?", body:"If you are harmed as a result of taking part, you may be eligible for compensation. The study is covered by clinical trial insurance in accordance with local regulations."},
+    {heading:"Contact information", body:"Principal Investigator: [name] · [institution] · [phone] · [email]"},
+    {heading:"Statement of consent", body:"I confirm that I have read and understood this information sheet, have had the opportunity to ask questions, and voluntarily agree to take part in this study."}
+  ];
+}
 
 function blankState(){
   return {
@@ -283,8 +290,24 @@ function blankState(){
         looks:[0.25,0.50,0.75,1.00],
         spending:"Lan-DeMets O'Brien-Fleming"
       },
-      safety:{ ctcae:"CTCAE v5.0", grade3Alert:3, grade5Stop:true }
+      safety:{ ctcae:"CTCAE v5.0", grade3Alert:3, grade5Stop:true },
+      design:{
+        type:"prospective",
+        followUpDays:180,
+        irbRef:"EC-2025-0114",
+        consentRequired:true,
+        consentModel:"Written informed consent (IRB-approved, versioned)",
+        retrospectiveSource:"",
+        retrospectiveIndexEvent:"",
+        dataCutoff:null
+      }
     },
+    consentForms:[
+      {id:"CF-1",version:"v1.0",title:"Main Study Informed Consent Form",
+       approvedAt:"2025-01-10",approvedBy:"EC-2025-0114",active:true,
+       sections: defaultConsentSections()}
+    ],
+    consents:[],
     subjects:[],
     aes:[],
     sites:[
@@ -298,13 +321,11 @@ function blankState(){
   };
 }
 
-/* ---------- audit ---------- */
 function audit(category, action, detail){
   S.audit.unshift({ id:uid("AUD"), ts:nowISO(), actor:"investigator@site", category, action, detail });
   if(S.audit.length > 500) S.audit.length = 500;
 }
 
-/* ---------- persistence ---------- */
 function save(){
   try{
     localStorage.setItem(KEY, JSON.stringify(S));
@@ -317,7 +338,6 @@ function load(){
   return null;
 }
 
-/* ---------- toast ---------- */
 let toastTimer = null;
 function toast(msg, kind){
   const el = $("#toast");
@@ -328,7 +348,6 @@ function toast(msg, kind){
   toastTimer = setTimeout(()=>{ el.className = "toast"; }, 2800);
 }
 
-/* ---------- modal ---------- */
 function modal(opts){
   const root = $("#modalRoot");
   const fields = opts.fields || [];
@@ -363,7 +382,6 @@ function modal(opts){
 /* =========================================================
    STATISTICS
    ========================================================= */
-
 function spendOBF(t, alpha){
   const z = normInv(1 - alpha/2);
   return 2 - 2*normCdf(z/Math.sqrt(t));
@@ -405,12 +423,8 @@ function computeBoundaries(looks, alpha){
     const c = (lo+hi)/2;
 
     out.push({
-      look: k+1,
-      t: t,
-      alphaCum: targetCum,
-      alphaIncr: incr,
-      z: c,
-      nominalP: 2*(1 - normCdf(c))
+      look: k+1, t: t, alphaCum: targetCum, alphaIncr: incr,
+      z: c, nominalP: 2*(1 - normCdf(c))
     });
     cum = targetCum;
 
@@ -596,9 +610,56 @@ const CTCAE_TERMS = [
 ];
 
 /* =========================================================
+   CONSENT HELPERS
+   ========================================================= */
+function consentForSubject(subjectId){
+  const cs = S.consents.filter(function(c){ return c.subjectId === subjectId; });
+  if(cs.length === 0) return null;
+  const signed = cs.find(function(c){ return c.status === "signed"; });
+  return signed || cs[0];
+}
+function latestConsentRecord(subjectId){
+  const cs = S.consents.filter(function(c){ return c.subjectId === subjectId; });
+  if(cs.length === 0) return null;
+  cs.sort(function(a,b){ return String(b.signedAt || b.id).localeCompare(String(a.signedAt || a.id)); });
+  return cs[0];
+}
+function consentBadge(status){
+  if(status === "signed") return '<span class="badge b-active">Signed</span>';
+  if(status === "withdrawn") return '<span class="badge b-closed">Withdrawn</span>';
+  if(status === "waived") return '<span class="badge b-pending">Waived</span>';
+  return '<span class="badge b-pending">' + esc(status || "—") + '</span>';
+}
+function consentCell(subject){
+  const c = consentForSubject(subject.id);
+  if(!c){
+    if(S.protocol.design.consentRequired) return '<span class="badge b-suspended">Missing</span>';
+    return '<span class="badge b-pending">Waived</span>';
+  }
+  if(c.status === "signed") return '<span class="badge b-active">' + esc(c.formVersion) + '</span>';
+  if(c.status === "withdrawn") return '<span class="badge b-closed">Withdrawn</span>';
+  if(c.status === "waived") return '<span class="badge b-pending">Waived</span>';
+  return '<span class="badge b-pending">' + esc(c.status) + '</span>';
+}
+function bumpVersion(v){
+  const m = String(v).match(/v?(\d+)\.(\d+)/);
+  if(!m) return "v1.0";
+  return "v" + m[1] + "." + (parseInt(m[2],10) + 1);
+}
+function designNarrative(d){
+  if(d.type === "prospective"){
+    return "Prospective cohort: participants are consented, randomised, and followed forward in time. Outcomes are captured longitudinally at scheduled visits.";
+  }
+  if(d.type === "retrospective"){
+    return "Retrospective cohort: cases are identified from existing records and abstracted retrospectively. Outcomes are already known at the time of data entry. " +
+      (d.consentRequired ? "Consent is obtained for data use." : "A waiver of consent applies (per IRB reference " + d.irbRef + ").");
+  }
+  return "Hybrid design: combines prospective follow-up with retrospective data abstraction for selected endpoints.";
+}
+
+/* =========================================================
    CHART RENDERERS
    ========================================================= */
-
 function svgKM(theme){
   const T = theme || THEME_DARK;
   const W = 820, H = 340, m = {l:62, r:26, t:26, b:48};
@@ -791,12 +852,8 @@ function interimSummary(){
   });
 
   return {
-    bounds: bounds,
-    arms: arms,
-    enrolled: enrolled,
-    totalTarget: totalTarget,
-    infoFrac: infoFrac,
-    currentLook: currentLook,
+    bounds: bounds, arms: arms, enrolled: enrolled, totalTarget: totalTarget,
+    infoFrac: infoFrac, currentLook: currentLook,
     currentBound: bounds[currentLook] || bounds[bounds.length-1]
   };
 }
@@ -807,28 +864,23 @@ function armSummary(armId){
   const succ = ss.filter(function(s){ return s.response === 1; }).length;
   const R = S.protocol.randomization;
   return {
-    n: ss.length,
-    evalN: evalN,
-    succ: succ,
+    n: ss.length, evalN: evalN, succ: succ,
     mean: (succ + R.priorA)/(evalN + R.priorA + R.priorB)
   };
 }
 
 function safetyMatrix(){
   const p = S.protocol;
-  const rows = p.arms.map(function(a){
+  return p.arms.map(function(a){
     const grades = [0,0,0,0,0];
     S.aes.forEach(function(e){
       const s = S.subjects.find(function(x){ return x.id === e.subjectId; });
-      if(s && s.arm === a.id && e.grade >= 1 && e.grade <= 5){
-        grades[e.grade - 1]++;
-      }
+      if(s && s.arm === a.id && e.grade >= 1 && e.grade <= 5) grades[e.grade - 1]++;
     });
     const total = grades.reduce(function(x,y){ return x+y; }, 0);
     const g3plus = grades[2] + grades[3] + grades[4];
     return { arm:a, grades:grades, total:total, g3plus:g3plus };
   });
-  return rows;
 }
 
 function kitStats(){
@@ -845,6 +897,7 @@ function kitStats(){
    ========================================================= */
 const NAV = [
   {id:"protocol", label:"Protocol & Arms", icon:"▣"},
+  {id:"design",   label:"Design & Consent", icon:"✎"},
   {id:"random",   label:"Randomization",  icon:"◈"},
   {id:"interim",  label:"Interim Analysis", icon:"▲"},
   {id:"safety",   label:"Safety · CTCAE v5.0", icon:"⚠"},
@@ -852,6 +905,18 @@ const NAV = [
   {id:"audit",    label:"Audit Trail", icon:"☰"}
 ];
 
+function kpi(label, value, sub, cls){
+  return '<div class="card kpi ' + (cls || "") + '">' +
+    '<div class="k-label">' + label + '</div>' +
+    '<div class="k-val">' + value + '</div>' +
+    '<div class="k-sub">' + sub + '</div>' +
+  '</div>';
+}
+function field(label, inner){
+  return '<label class="fld"><span>' + label + '</span>' + inner + '</label>';
+}
+
+/* ---------- Protocol view ---------- */
 function viewProtocol(){
   const p = S.protocol;
   const n = S.subjects.length;
@@ -865,7 +930,7 @@ function viewProtocol(){
   html += '<div class="grid g4">' +
     kpi("Protocol ID", esc(p.id), esc(p.sponsor), "accent") +
     kpi("Enrolled", n + " / " + totalTarget, pct(n/Math.max(totalTarget,1),0) + " of target", "ok") +
-    kpi("Active arms", activeArms + " / " + p.arms.length, p.arms.filter(function(a){return a.status==="pending";}).length + " pending activation", "") +
+    kpi("Active arms", activeArms + " / " + p.arms.length, p.arms.filter(function(a){return a.status==="pending";}).length + " pending", "") +
     kpi("Shared control pool", ctrlN, p.control.label, "") +
   '</div>';
 
@@ -939,14 +1004,6 @@ function viewProtocol(){
   return html;
 }
 
-function kpi(label, value, sub, cls){
-  return '<div class="card kpi ' + (cls || "") + '">' +
-    '<div class="k-label">' + label + '</div>' +
-    '<div class="k-val">' + value + '</div>' +
-    '<div class="k-sub">' + sub + '</div>' +
-  '</div>';
-}
-
 function armActions(a){
   const btns = [];
   if(a.status === "pending"){
@@ -962,15 +1019,121 @@ function armActions(a){
   return '<div class="row">' + btns.join("") + '</div>';
 }
 
+/* ---------- Design & Consent view ---------- */
+function viewDesign(){
+  const p = S.protocol;
+  const d = p.design;
+  const forms = S.consentForms || [];
+  const signed = S.consents.filter(function(c){ return c.status === "signed"; }).length;
+  const withdrawn = S.consents.filter(function(c){ return c.status === "withdrawn"; }).length;
+  const waived = S.consents.filter(function(c){ return c.status === "waived"; }).length;
+
+  let html = '<h1>Study Design &amp; Consent</h1>' +
+    '<p class="lede">Prospective and retrospective design parameters, IRB/EC references, and participant consent management.</p>';
+
+  html += '<div class="grid g4">' +
+    kpi("Design type", capitalize(d.type), designTypeSub(d), "accent") +
+    kpi("Follow-up window", d.followUpDays + " days", "Planned observation", "") +
+    kpi("Consent required", d.consentRequired ? "Yes" : "No", d.consentRequired ? "Written informed consent" : "Waiver applies", d.consentRequired ? "warn" : "") +
+    kpi("Consents", signed + " signed", withdrawn + " withdrawn · " + waived + " waived", "ok") +
+  '</div>';
+
+  html += '<div class="card sec" style="margin-top:16px">' +
+    '<div class="row spread"><h2>Study design</h2>' +
+    '<button class="btn btn-sm" data-act="editDesign">Edit design</button></div>' +
+    '<div class="grid g3">' +
+      designField("Design type", capitalize(d.type)) +
+      designField("Follow-up window", d.followUpDays + " days") +
+      designField("IRB / EC reference", d.irbRef) +
+      designField("Consent model", d.consentModel) +
+      designField("Data cut-off", d.dataCutoff || "Not set") +
+      designField("Consent required", d.consentRequired ? "Yes" : "No (waiver)") +
+    '</div>' +
+    (d.retrospectiveSource ? '<div class="hint"><strong>Retrospective source:</strong> ' + esc(d.retrospectiveSource) + '</div>' : "") +
+    '<div class="hint">' + designNarrative(d) + '</div>' +
+  '</div>';
+
+  html += '<div class="card sec">' +
+    '<div class="row spread"><h2>Consent form versions</h2>' +
+    '<button class="btn btn-sm" data-act="newConsentForm">New version</button></div>' +
+    '<div class="tw"><table><thead><tr>' +
+      '<th>Version</th><th>Title</th><th>Approved</th><th>Approved by</th><th>Status</th><th>Actions</th>' +
+    '</tr></thead><tbody>';
+
+  forms.forEach(function(f){
+    html += '<tr>' +
+      '<td class="mono">' + esc(f.version) + '</td>' +
+      '<td><strong>' + esc(f.title) + '</strong></td>' +
+      '<td class="mono">' + esc(f.approvedAt) + '</td>' +
+      '<td>' + esc(f.approvedBy) + '</td>' +
+      '<td>' + (f.active ? '<span class="badge b-active">Active</span>' : '<span class="badge b-pending">Superseded</span>') + '</td>' +
+      '<td><div class="row">' +
+        '<button class="btn btn-sm btn-ghost" data-act="previewConsentForm" data-id="' + esc(f.id) + '">Preview</button>' +
+        '<button class="btn btn-sm btn-ghost" data-act="exportConsentForm" data-id="' + esc(f.id) + '">Export</button>' +
+      '</div></td>' +
+    '</tr>';
+  });
+  html += '</tbody></table></div>' +
+    '<div class="hint">Consent forms are versioned. Each consent record binds a subject to the specific version they signed. When a form is amended, create a new version and re-consent affected subjects.</div>' +
+  '</div>';
+
+  html += '<div class="card">' +
+    '<div class="row spread"><h2>Consent registry</h2>' +
+    '<div class="row">' +
+      '<button class="btn btn-sm btn-ghost" data-act="recordConsentManual">Record consent</button>' +
+      '<span class="chip">' + S.consents.length + ' records</span>' +
+    '</div></div>' +
+    '<div class="tw" style="max-height:460px;overflow-y:auto"><table><thead><tr>' +
+      '<th>Consent ID</th><th>Subject</th><th>Form version</th><th>Status</th>' +
+      '<th>Signed</th><th>Witness</th><th>Withdrawn</th><th>Action</th>' +
+    '</tr></thead><tbody>';
+
+  if(S.consents.length === 0){
+    html += '<tr><td colspan="8" class="hint">No consent records yet. Consents are recorded automatically at enrollment, or manually above.</td></tr>';
+  }
+  S.consents.slice().reverse().forEach(function(c){
+    html += '<tr>' +
+      '<td class="mono">' + esc(c.id) + '</td>' +
+      '<td class="mono">' + esc(c.subjectId) + '</td>' +
+      '<td class="mono">' + esc(c.formVersion) + '</td>' +
+      '<td>' + consentBadge(c.status) + '</td>' +
+      '<td class="mono">' + esc((c.signedAt || "—").slice(0,10)) + '</td>' +
+      '<td>' + esc(c.witness || "—") + '</td>' +
+      '<td class="mono">' + esc((c.withdrawnAt || "—").slice(0,10)) + '</td>' +
+      '<td>' + (c.status === "signed"
+        ? '<button class="btn btn-sm btn-danger" data-act="withdrawConsent" data-id="' + esc(c.id) + '">Withdraw</button>'
+        : '<span class="hint">—</span>') + '</td>' +
+    '</tr>';
+  });
+  html += '</tbody></table></div></div>';
+
+  return html;
+}
+
+function designTypeSub(d){
+  if(d.type === "prospective") return "Forward follow-up";
+  if(d.type === "retrospective") return "Existing records";
+  return "Mixed";
+}
+function designField(label, value){
+  return '<div class="kpi" style="padding:10px 12px">' +
+    '<div class="k-label">' + esc(label) + '</div>' +
+    '<div style="font-size:14px;font-weight:700;margin-top:4px;color:#0b1730">' + esc(value) + '</div>' +
+  '</div>';
+}
+
+/* ---------- Randomization view ---------- */
 function viewRandom(){
   const p = S.protocol;
   const R = p.randomization;
+  const isRetro = p.design.type === "retrospective";
 
   let html = '<h1>Randomization</h1>' +
-    '<p class="lede">Stratified response-adaptive allocation with concurrent shared control and allocation floors.</p>';
+    '<p class="lede">Stratified response-adaptive allocation with concurrent shared control and allocation floors. ' +
+    (isRetro ? 'Retrospective data abstraction mode.' : 'Prospective enrollment with participant consent.') + '</p>';
 
   html += '<div class="card sec">' +
-    '<h2>Enrol &amp; randomize a subject</h2>' +
+    '<h2>' + (isRetro ? 'Abstract a retrospective case' : 'Enrol &amp; randomize a subject') + '</h2>' +
     '<div class="formgrid">' +
       field("Site", '<select id="f_site">' + S.sites.map(function(s){
         return '<option value="' + s.id + '">' + esc(s.id + " · " + s.name) + '</option>';
@@ -983,9 +1146,21 @@ function viewRandom(){
       field("Region", '<select id="f_region">' + p.strata[1].levels.map(function(l){
         return '<option>' + esc(l) + '</option>';
       }).join("") + '</select>') +
-      '<div><button class="btn" style="width:100%" data-act="enroll">Randomize subject</button></div>' +
-    '</div>' +
-    '<div class="hint">The allocator evaluates the Beta posteriors for the selected stratum, applies allocation floors (control ≥ ' +
+      (isRetro ? field("Data source", '<select id="f_source">' +
+        ['Electronic health record','Cancer registry','Claims database','Chart review','Other']
+          .map(function(o){ return '<option>' + o + '</option>'; }).join("") + '</select>') : '') +
+      (isRetro ? field("Index date", '<input id="f_indexdate" type="date" value="' + today() + '"/>') : '') +
+      '<div><button class="btn" style="width:100%" data-act="enroll">' +
+        (isRetro ? 'Abstract &amp; randomize' : 'Randomize subject') + '</button></div>' +
+    '</div>';
+
+  if(p.design.consentRequired){
+    html += '<div class="alert info"><strong>Consent required.</strong> Clicking randomize will open the consent recording modal. Enrollment proceeds only after consent is recorded.</div>';
+  } else {
+    html += '<div class="alert warn"><strong>Consent waived.</strong> ' + esc(p.design.consentModel) + ' (IRB ' + esc(p.design.irbRef) + '). A waiver record will be created automatically.</div>';
+  }
+
+  html += '<div class="hint">The allocator evaluates the Beta posteriors for the selected stratum, applies allocation floors (control ≥ ' +
       pct(R.controlFloor,0) + ', each experimental arm ≥ ' + pct(R.minAlloc,0) + '), and assigns a kit from the matching site/arm pool.</div>' +
   '</div>';
 
@@ -1021,12 +1196,12 @@ function viewRandom(){
     '<span class="chip">' + S.subjects.length + ' subjects</span></div>' +
     '<div class="tw" style="max-height:520px;overflow-y:auto"><table><thead><tr>' +
       '<th>Subject</th><th>Site</th><th>Arm</th><th>Stratum</th><th class="num">Age</th><th>Sex</th>' +
-      '<th class="num">Response</th><th class="num">Time (d)</th><th>Event</th><th>Outcome</th>' +
+      '<th>Consent</th><th class="num">Response</th><th class="num">Time (d)</th><th>Event</th><th>Outcome</th>' +
     '</tr></thead><tbody>';
 
   const rows = S.subjects.slice().reverse();
   if(rows.length === 0){
-    html += '<tr><td colspan="10" class="hint">No subjects randomized yet. Load demo data or enrol a subject above.</td></tr>';
+    html += '<tr><td colspan="11" class="hint">No subjects randomized yet. Load demo data or enrol a subject above.</td></tr>';
   }
   rows.forEach(function(s){
     const arm = p.arms.find(function(a){ return a.id === s.arm; });
@@ -1038,6 +1213,7 @@ function viewRandom(){
       '<td>' + esc(strat) + '</td>' +
       '<td class="num">' + esc(s.age) + '</td>' +
       '<td>' + esc(s.sex) + '</td>' +
+      '<td>' + consentCell(s) + '</td>' +
       '<td class="num">' + (s.response == null ? "—" : (s.response ? "Yes" : "No")) + '</td>' +
       '<td class="num">' + (s.time == null ? "—" : s.time) + '</td>' +
       '<td>' + (s.event == null ? "—" : (s.event ? '<span class="badge b-closed">Event</span>' : '<span class="badge b-pending">Censored</span>')) + '</td>' +
@@ -1050,10 +1226,7 @@ function viewRandom(){
   return html;
 }
 
-function field(label, inner){
-  return '<label class="fld"><span>' + label + '</span>' + inner + '</label>';
-}
-
+/* ---------- Interim view ---------- */
 function viewInterim(){
   const sum = interimSummary();
   const p = S.protocol;
@@ -1098,7 +1271,7 @@ function viewInterim(){
       '<th class="num">HR (95% CI)</th><th class="num">Z</th><th>Boundary crossing</th>' +
     '</tr></thead><tbody>';
 
-  sum.arms.forEach(function(a, i){
+  sum.arms.forEach(function(a){
     const cross = Number.isFinite(a.z) && Math.abs(a.z) >= sum.currentBound.z;
     html += '<tr>' +
       '<td><strong>' + esc(a.arm.code) + '</strong> <span class="hint">' + esc(a.arm.name) + '</span></td>' +
@@ -1123,6 +1296,7 @@ function viewInterim(){
   return html;
 }
 
+/* ---------- Safety view ---------- */
 function viewSafety(){
   const p = S.protocol;
   const matrix = safetyMatrix();
@@ -1223,6 +1397,7 @@ function viewSafety(){
   return html;
 }
 
+/* ---------- Sites view ---------- */
 function viewSites(){
   const ks = kitStats();
 
@@ -1287,9 +1462,10 @@ function viewSites(){
   return html;
 }
 
+/* ---------- Audit view ---------- */
 function viewAudit(){
   let html = '<h1>Governance Audit Trail</h1>' +
-    '<p class="lede">Immutable in-session record of every governance, randomization, safety and supply action.</p>';
+    '<p class="lede">Immutable in-session record of every governance, design, consent, randomization, safety and supply action.</p>';
 
   html += '<div class="card">' +
     '<div class="row spread"><h2>Audit entries</h2>' +
@@ -1329,6 +1505,12 @@ function handleAction(e){
   if(act === "outcome"){ recordOutcome(id); return; }
   if(act === "addAE"){ addAE(); return; }
   if(act === "dispense"){ dispenseKit(id); return; }
+  if(act === "editDesign"){ editDesign(); return; }
+  if(act === "newConsentForm"){ newConsentForm(); return; }
+  if(act === "previewConsentForm"){ previewConsentForm(id); return; }
+  if(act === "exportConsentForm"){ exportConsentForm(id); return; }
+  if(act === "withdrawConsent"){ withdrawConsent(id); return; }
+  if(act === "recordConsentManual"){ recordConsentManual(); return; }
 }
 
 function armLifecycle(armId, newStatus){
@@ -1347,66 +1529,393 @@ function armLifecycle(armId, newStatus){
       if(newStatus === "active" && !arm.activated) arm.activated = today();
       if(newStatus === "closed") arm.closed = today();
       audit("Governance", "Arm " + arm.code + ": " + old + " → " + newStatus, reason);
-      save();
-      render();
+      save(); render();
       toast("Arm " + arm.code + " is now " + newStatus, "ok");
     }
   });
 }
 
+/* ---------- Design editing ---------- */
+function editDesign(){
+  const d = S.protocol.design;
+  modal({
+    title: "Edit study design",
+    desc: "Design changes are recorded in the audit trail and reflected in the exported dossier. Changing the design type does not affect already-enrolled subjects.",
+    fields: [
+      { label: "Design type (prospective / retrospective / hybrid)", value: d.type },
+      { label: "Follow-up window (days)", value: String(d.followUpDays) },
+      { label: "IRB / EC reference", value: d.irbRef },
+      { label: "Consent model", value: d.consentModel },
+      { label: "Consent required (true / false)", value: String(d.consentRequired) },
+      { label: "Retrospective data source (if applicable)", value: d.retrospectiveSource || "" }
+    ],
+    okLabel: "Save design",
+    onOk: function(vals){
+      const typeRaw = (vals[0] || "").trim().toLowerCase();
+      const valid = ["prospective","retrospective","hybrid"];
+      if(valid.indexOf(typeRaw) !== -1) d.type = typeRaw;
+
+      const fu = parseInt(vals[1], 10);
+      if(Number.isFinite(fu) && fu > 0) d.followUpDays = fu;
+
+      if((vals[2] || "").trim()) d.irbRef = vals[2].trim();
+      if((vals[3] || "").trim()) d.consentModel = vals[3].trim();
+
+      const cr = (vals[4] || "").trim().toLowerCase();
+      d.consentRequired = (cr === "true" || cr === "1" || cr === "yes");
+
+      d.retrospectiveSource = (vals[5] || "").trim();
+
+      audit("Governance", "Study design updated",
+        "type=" + d.type + " · consentRequired=" + d.consentRequired +
+        " · followUp=" + d.followUpDays + " · IRB=" + d.irbRef);
+
+      save(); render();
+      toast("Study design updated", "ok");
+    }
+  });
+}
+
+/* ---------- Consent form versioning ---------- */
+function newConsentForm(){
+  const forms = S.consentForms;
+  const last = forms[forms.length - 1];
+  const nextVersion = last ? bumpVersion(last.version) : "v1.0";
+
+  modal({
+    title: "New consent form version",
+    desc: "Creating a new version supersedes the previous active form. Existing consents remain bound to the version they were signed against.",
+    fields: [
+      { label: "Version", value: nextVersion },
+      { label: "Title", value: last ? last.title : "Main Study Informed Consent Form" },
+      { label: "Approved date (YYYY-MM-DD)", value: today() },
+      { label: "Approved by (IRB / EC)", value: S.protocol.design.irbRef }
+    ],
+    okLabel: "Create version",
+    onOk: function(vals){
+      const version = (vals[0] || "").trim() || nextVersion;
+      const title = (vals[1] || "").trim() || "Consent Form";
+      const approvedAt = (vals[2] || "").trim() || today();
+      const approvedBy = (vals[3] || "").trim() || S.protocol.design.irbRef;
+
+      forms.forEach(function(f){ f.active = false; });
+
+      forms.push({
+        id: "CF-" + (forms.length + 1),
+        version: version,
+        title: title,
+        approvedAt: approvedAt,
+        approvedBy: approvedBy,
+        active: true,
+        sections: defaultConsentSections()
+      });
+
+      audit("Consent", "New consent form version " + version + " approved",
+        "By " + approvedBy + " on " + approvedAt);
+      save(); render();
+      toast("Consent form " + version + " created", "ok");
+    }
+  });
+}
+
+function consentFormHTML(form){
+  const p = S.protocol;
+  const css =
+    "body{font-family:Georgia,'Times New Roman',serif;max-width:820px;margin:30px auto;padding:0 28px;line-height:1.65;color:#111}" +
+    "h1{font-size:22px;border-bottom:2px solid #1d4ed8;padding-bottom:10px;margin-bottom:6px}" +
+    "h2{font-size:13px;text-transform:uppercase;letter-spacing:1px;margin-top:26px;color:#1d4ed8;border-bottom:1px solid #dbeafe;padding-bottom:4px}" +
+    ".meta{font-size:12px;color:#555;margin-bottom:22px}" +
+    ".meta strong{color:#1d4ed8}" +
+    "p{margin:8px 0;font-size:13.5px}" +
+    ".sigtable{width:100%;border-collapse:collapse;margin-top:14px}" +
+    ".sigtable td{border:1px solid #999;padding:14px 10px 8px;height:56px;vertical-align:top;width:33%}" +
+    ".sigtable .lbl{font-size:10px;color:#555;text-transform:uppercase;letter-spacing:.5px}" +
+    ".footer{margin-top:36px;font-size:10px;color:#888;border-top:1px solid #ddd;padding-top:10px}" +
+    "@media print{body{margin:0;max-width:100%}}";
+
+  let html = '<!doctype html><html><head><meta charset="utf-8"><title>' +
+    esc(form.title) + ' ' + esc(form.version) + '</title><style>' + css + '</style></head><body>';
+  html += '<h1>' + esc(form.title) + '</h1>';
+  html += '<div class="meta"><strong>Protocol:</strong> ' + esc(p.id) +
+    ' · <strong>Version:</strong> ' + esc(form.version) +
+    ' · <strong>Approved:</strong> ' + esc(form.approvedAt) + ' by ' + esc(form.approvedBy) + '</div>';
+
+  form.sections.forEach(function(sec){
+    html += '<h2>' + esc(sec.heading) + '</h2>';
+    html += '<p>' + esc(sec.body) + '</p>';
+  });
+
+  html += '<h2>Signatures</h2>';
+  html += '<table class="sigtable"><tr>' +
+    '<td><div class="lbl">Participant name</div></td>' +
+    '<td><div class="lbl">Participant signature</div></td>' +
+    '<td><div class="lbl">Date</div></td>' +
+  '</tr></table>';
+  html += '<table class="sigtable"><tr>' +
+    '<td><div class="lbl">Witness name</div></td>' +
+    '<td><div class="lbl">Witness signature</div></td>' +
+    '<td><div class="lbl">Date</div></td>' +
+  '</tr></table>';
+  html += '<table class="sigtable"><tr>' +
+    '<td><div class="lbl">Investigator name</div></td>' +
+    '<td><div class="lbl">Investigator signature</div></td>' +
+    '<td><div class="lbl">Date</div></td>' +
+  '</tr></table>';
+
+  html += '<div class="footer">StrataTrial consent form template — ' + esc(form.version) +
+    '. This template must be adapted to local regulatory requirements before use.</div>';
+  html += '</body></html>';
+  return html;
+}
+
+function previewConsentForm(formId){
+  const form = S.consentForms.find(function(f){ return f.id === formId; });
+  if(!form) return;
+  const html = consentFormHTML(form);
+
+  const root = $("#modalRoot");
+  root.innerHTML =
+    '<div class="mb" style="padding:20px">' +
+      '<div class="md" style="width:min(820px,100%);height:min(90vh,900px);display:flex;flex-direction:column;gap:10px">' +
+        '<div class="row spread">' +
+          '<h3>' + esc(form.title) + ' — ' + esc(form.version) + '</h3>' +
+          '<button class="btn btn-sm btn-ghost" id="pClose">Close</button>' +
+        '</div>' +
+        '<iframe id="pFrame" style="flex:1;border:1px solid var(--line);border-radius:8px;background:#fff"></iframe>' +
+        '<div class="row" style="justify-content:flex-end">' +
+          '<button class="btn" id="pExport">Export consent form</button>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+
+  const frame = $("#pFrame");
+  const doc = frame.contentDocument || frame.contentWindow.document;
+  doc.open(); doc.write(html); doc.close();
+
+  $("#pClose").onclick = function(){ root.innerHTML = ""; };
+  $("#pExport").onclick = function(){ exportConsentForm(formId); };
+}
+
+function exportConsentForm(formId){
+  const form = S.consentForms.find(function(f){ return f.id === formId; });
+  if(!form) return;
+  const html = consentFormHTML(form);
+  const blob = new Blob([html], {type: "text/html;charset=utf-8"});
+  download(blob, "ConsentForm_" + S.protocol.id + "_" + form.version + "_" + today() + ".html");
+  audit("Export", "Consent form " + form.version + " exported", form.title);
+  save();
+  toast("Consent form exported", "ok");
+}
+
+function withdrawConsent(consentId){
+  const c = S.consents.find(function(x){ return x.id === consentId; });
+  if(!c || c.status !== "signed") return;
+
+  modal({
+    title: "Withdraw consent — " + c.subjectId,
+    desc: "Withdrawal is recorded against the consent record. Data already collected may still be used as permitted by regulation.",
+    fields: [
+      { label: "Withdrawal date (YYYY-MM-DD)", value: today() },
+      { label: "Reason for withdrawal", value: "" }
+    ],
+    okLabel: "Confirm withdrawal",
+    onOk: function(vals){
+      const wd = (vals[0] || "").trim() || today();
+      const reason = (vals[1] || "").trim() || "Not specified";
+      c.status = "withdrawn";
+      c.withdrawnAt = wd + "T00:00:00Z";
+      c.withdrawalReason = reason;
+
+      const s = S.subjects.find(function(x){ return x.id === c.subjectId; });
+      if(s){ s.consentStatus = "withdrawn"; }
+
+      audit("Consent", "Consent withdrawn for " + c.subjectId,
+        "Date " + wd + " · reason: " + reason);
+      save(); render();
+      toast("Consent withdrawn for " + c.subjectId, "ok");
+    }
+  });
+}
+
+function recordConsentManual(){
+  if(S.subjects.length === 0){ toast("No subjects enrolled yet", "bad"); return; }
+  const activeForm = S.consentForms.find(function(f){ return f.active; }) || S.consentForms[0];
+  if(!activeForm){ toast("No consent form configured", "bad"); return; }
+
+  modal({
+    title: "Record consent for existing subject",
+    desc: "Use this to re-consent a subject against a new consent form version or to record consent manually.",
+    fields: [
+      { label: "Subject ID", value: S.subjects[S.subjects.length - 1].id },
+      { label: "Form version", value: activeForm.version },
+      { label: "Signed date (YYYY-MM-DD)", value: today() },
+      { label: "Witness name", value: "" }
+    ],
+    okLabel: "Record consent",
+    onOk: function(vals){
+      const sid = (vals[0] || "").trim();
+      const version = (vals[1] || "").trim() || activeForm.version;
+      const signedAt = (vals[2] || "").trim() || today();
+      const witness = (vals[3] || "").trim();
+
+      const subject = S.subjects.find(function(s){ return s.id === sid; });
+      if(!subject){ toast("Subject not found", "bad"); return; }
+
+      S.consents.push({
+        id: "C-" + String(S.consents.length + 1).padStart(4, "0"),
+        subjectId: sid,
+        formVersion: version,
+        status: "signed",
+        signedAt: signedAt + "T00:00:00Z",
+        witness: witness || null,
+        withdrawnAt: null,
+        withdrawalReason: "",
+        capacity: true
+      });
+
+      subject.consentVersion = version;
+      subject.consentStatus = "signed";
+
+      audit("Consent", "Consent recorded for " + sid, "Form " + version + " signed " + signedAt);
+      save(); render();
+      toast("Consent recorded for " + sid, "ok");
+    }
+  });
+}
+
+/* ---------- Enrollment with consent ---------- */
 function enrollSubject(){
   const p = S.protocol;
-  const site = $("#f_site").value;
-  const age = parseInt($("#f_age").value, 10) || 0;
-  const sex = $("#f_sex").value;
-  const biomarker = $("#f_biomarker").value;
-  const region = $("#f_region").value;
+  const siteEl = $("#f_site");
+  if(!siteEl){ toast("Enrollment form not available", "bad"); return; }
 
-  const stratum = {};
-  stratum[p.strata[0].id] = biomarker;
-  stratum[p.strata[1].id] = region;
-
-  const armId = allocateArm(stratum);
-  if(!armId){ toast("No active arm available for allocation", "bad"); return; }
-  const arm = p.arms.find(function(a){ return a.id === armId; });
+  const vals = {
+    site: siteEl.value,
+    age: parseInt($("#f_age").value, 10) || 0,
+    sex: $("#f_sex").value,
+    biomarker: $("#f_biomarker").value,
+    region: $("#f_region").value,
+    dataSource: ($("#f_source") ? $("#f_source").value : ""),
+    indexDate: ($("#f_indexdate") ? $("#f_indexdate").value : "")
+  };
 
   const seq = S.subjects.length + 1;
   const subjectId = "S-" + String(seq).padStart(4, "0");
 
-  let kit = S.kits.find(function(k){
-    return k.status === "Available" && k.site === site && k.arm === armId;
-  });
-  if(!kit){
-    kit = S.kits.find(function(k){ return k.status === "Available" && k.arm === armId; });
+  if(p.design.consentRequired){
+    openConsentModal(subjectId, vals, function(consentRecord){
+      completeEnrollment(subjectId, vals, consentRecord);
+    });
+  } else {
+    const waiver = {
+      id: "C-" + String(S.consents.length + 1).padStart(4, "0"),
+      subjectId: subjectId,
+      formVersion: "WAIVER",
+      status: "waived",
+      signedAt: null,
+      witness: null,
+      withdrawnAt: null,
+      withdrawalReason: "",
+      capacity: true,
+      waiverRef: p.design.irbRef
+    };
+    S.consents.push(waiver);
+    audit("Consent", "Consent waiver applied for " + subjectId,
+      "Waiver per IRB " + p.design.irbRef + " · design=" + p.design.type);
+    completeEnrollment(subjectId, vals, waiver);
   }
-  let kitId = null;
-  if(kit){
-    kit.status = "Dispensed";
-    kitId = kit.id;
-  }
+}
 
-  S.subjects.push({
+function openConsentModal(subjectId, vals, callback){
+  const activeForm = S.consentForms.find(function(f){ return f.active; }) || S.consentForms[0];
+  if(!activeForm){ toast("No consent form configured", "bad"); return; }
+
+  modal({
+    title: "Record informed consent — " + subjectId,
+    desc: "Consent is recorded against " + activeForm.title + " (" + activeForm.version + "). Enrollment proceeds only after consent is recorded.",
+    fields: [
+      { label: "Consent form version", value: activeForm.version },
+      { label: "Signed date (YYYY-MM-DD)", value: today() },
+      { label: "Witness name", value: "" },
+      { label: "Capacity confirmed (yes / no)", value: "yes" }
+    ],
+    okLabel: "Record consent & enroll",
+    onOk: function(cvals){
+      const version = (cvals[0] || "").trim() || activeForm.version;
+      const signedAt = (cvals[1] || "").trim() || today();
+      const witness = (cvals[2] || "").trim();
+      const capacity = (cvals[3] || "").trim().toLowerCase();
+
+      const consentRecord = {
+        id: "C-" + String(S.consents.length + 1).padStart(4, "0"),
+        subjectId: subjectId,
+        formVersion: version,
+        status: "signed",
+        signedAt: signedAt + "T00:00:00Z",
+        witness: witness || null,
+        withdrawnAt: null,
+        withdrawalReason: "",
+        capacity: capacity === "yes"
+      };
+
+      S.consents.push(consentRecord);
+      audit("Consent", "Consent recorded for " + subjectId,
+        "Form " + version + " signed " + signedAt + (witness ? " · witness " + witness : ""));
+
+      callback(consentRecord);
+    }
+  });
+}
+
+function completeEnrollment(subjectId, vals, consentRecord){
+  const p = S.protocol;
+  const stratum = {};
+  stratum[p.strata[0].id] = vals.biomarker;
+  stratum[p.strata[1].id] = vals.region;
+
+  const armId = allocateArm(stratum);
+  if(!armId){ toast("No active arm available", "bad"); return; }
+  const arm = p.arms.find(function(a){ return a.id === armId; });
+
+  let kit = S.kits.find(function(k){
+    return k.status === "Available" && k.site === vals.site && k.arm === armId;
+  });
+  if(!kit) kit = S.kits.find(function(k){ return k.status === "Available" && k.arm === armId; });
+  let kitId = null;
+  if(kit){ kit.status = "Dispensed"; kitId = kit.id; }
+
+  const subject = {
     id: subjectId,
     enrolledAt: today(),
-    site: site,
+    site: vals.site,
     arm: armId,
     stratum: stratum,
-    age: age,
-    sex: sex,
+    age: vals.age,
+    sex: vals.sex,
     response: null,
     time: null,
     event: null,
-    kit: kitId
-  });
+    kit: kitId,
+    consentVersion: consentRecord ? consentRecord.formVersion : null,
+    consentStatus: consentRecord ? consentRecord.status : null,
+    designType: p.design.type
+  };
 
-  audit("Randomization",
-    "Subject " + subjectId + " allocated to " + arm.code,
-    "Stratum " + biomarker + " / " + region + " · site " + site +
-    (kitId ? " · kit " + kitId : " · no kit available"));
+  if(p.design.type === "retrospective" || p.design.type === "hybrid"){
+    subject.dataSource = vals.dataSource || p.design.retrospectiveSource || "";
+    subject.indexDate = vals.indexDate || null;
+    subject.abstractionDate = today();
+  }
 
-  save();
-  render();
-  toast("Subject " + subjectId + " randomized to " + arm.code, "ok");
+  S.subjects.push(subject);
+
+  audit("Randomization", "Subject " + subjectId + " allocated to " + arm.code,
+    "Stratum " + vals.biomarker + "/" + vals.region + " · site " + vals.site +
+    (kitId ? " · kit " + kitId : " · no kit") +
+    (consentRecord ? " · consent " + consentRecord.formVersion : ""));
+
+  save(); render();
+  toast("Subject " + subjectId + " enrolled in " + arm.code, "ok");
 }
 
 function recordOutcome(subjectId){
@@ -1415,7 +1924,8 @@ function recordOutcome(subjectId){
 
   modal({
     title: "Record outcome — " + subjectId,
-    desc: "Response drives the response-adaptive allocator. Time and event drive the Kaplan-Meier and log-rank analyses.",
+    desc: "Response drives the response-adaptive allocator. Time and event drive the Kaplan-Meier and log-rank analyses." +
+      (S.protocol.design.type === "retrospective" ? " In retrospective mode this is data abstraction from existing records." : ""),
     fields: [
       { label: "Response (1 = responder, 0 = non-responder)", value: s.response == null ? "" : String(s.response) },
       { label: "Time from randomization (days)", value: s.time == null ? "" : String(s.time) },
@@ -1433,8 +1943,7 @@ function recordOutcome(subjectId){
 
       audit("Outcome", "Outcome recorded for " + subjectId,
         "response=" + s.response + ", time=" + s.time + ", event=" + s.event);
-      save();
-      render();
+      save(); render();
       toast("Outcome saved for " + subjectId, "ok");
     }
   });
@@ -1486,8 +1995,7 @@ function addAE(){
     }
   }
 
-  save();
-  render();
+  save(); render();
   toast("Adverse event recorded", "ok");
 }
 
@@ -1496,8 +2004,7 @@ function dispenseKit(kitId){
   if(!k) return;
   k.status = "Dispensed";
   audit("Supply", "Kit " + k.id + " dispensed", "Site " + k.site + " · arm " + k.arm + " · lot " + k.lot);
-  save();
-  render();
+  save(); render();
   toast("Kit " + k.id + " dispensed", "ok");
 }
 
@@ -1511,7 +2018,11 @@ function csvEscape(v){
 
 function exportCSV(){
   const p = S.protocol;
-  const header = ["subject_id","enrolled_at","site","arm_id","arm_code","stratum","age","sex","response","time_days","event","kit_id"];
+  const header = [
+    "subject_id","enrolled_at","site","arm_id","arm_code","stratum","age","sex",
+    "consent_version","consent_status","design_type",
+    "response","time_days","event","kit_id"
+  ];
   const lines = [header.join(",")];
 
   S.subjects.forEach(function(s){
@@ -1519,9 +2030,13 @@ function exportCSV(){
     const stratum = Object.keys(s.stratum || {}).map(function(k){
       return k + "=" + s.stratum[k];
     }).join("; ");
+    const c = latestConsentRecord(s.id);
     lines.push([
       s.id, s.enrolledAt, s.site, s.arm, arm ? arm.code : "", stratum,
       s.age, s.sex,
+      c ? c.formVersion : "",
+      c ? c.status : "",
+      s.designType || p.design.type,
       s.response == null ? "" : s.response,
       s.time == null ? "" : s.time,
       s.event == null ? "" : s.event,
@@ -1550,6 +2065,7 @@ function download(blob, name){
 
 function dossierHTML(forPrint){
   const p = S.protocol;
+  const d = p.design;
   const sum = interimSummary();
   const matrix = safetyMatrix();
   const T = THEME_LIGHT;
@@ -1605,6 +2121,7 @@ function dossierHTML(forPrint){
     kpiLight("Efficacy boundary |Z|", fmt(sum.currentBound.z,3), "Nominal p " + fmt(sum.currentBound.nominalP,4)) +
   '</div>';
 
+  /* 1. Protocol summary */
   body += '<h2>1 · Protocol summary</h2>' +
     '<div class="kv">' +
       '<div class="kk">Protocol ID</div><div>' + esc(p.id) + '</div>' +
@@ -1619,7 +2136,20 @@ function dossierHTML(forPrint){
       '<div class="kk">Stratification</div><div>' + p.strata.map(function(f){ return esc(f.name) + ' (' + f.levels.join(', ') + ')'; }).join(' · ') + '</div>' +
     '</div>';
 
-  body += '<h2>2 · Arm allocation matrix</h2>';
+  /* 2. Study design */
+  body += '<h2>2 · Study design</h2>' +
+    '<div class="kv">' +
+      '<div class="kk">Design type</div><div>' + esc(capitalize(d.type)) + '</div>' +
+      '<div class="kk">Follow-up window</div><div>' + d.followUpDays + ' days</div>' +
+      '<div class="kk">IRB / EC reference</div><div>' + esc(d.irbRef) + '</div>' +
+      '<div class="kk">Consent model</div><div>' + esc(d.consentModel) + '</div>' +
+      '<div class="kk">Consent required</div><div>' + (d.consentRequired ? 'Yes' : 'No (waiver applies)') + '</div>' +
+      (d.retrospectiveSource ? '<div class="kk">Retrospective source</div><div>' + esc(d.retrospectiveSource) + '</div>' : '') +
+    '</div>' +
+    '<div class="hint">' + esc(designNarrative(d)) + '</div>';
+
+  /* 3. Arm allocation matrix */
+  body += '<h2>3 · Arm allocation matrix</h2>';
   body += '<table><thead><tr><th>ID</th><th>Code</th><th>Arm</th><th>Dose</th><th class="num">Target</th><th class="num">Enrolled</th><th class="num">Responders</th><th class="num">Posterior rate</th><th>Status</th><th>Activated</th><th>Closed</th></tr></thead><tbody>';
   p.arms.forEach(function(a){
     const s = armSummary(a.id);
@@ -1639,13 +2169,16 @@ function dossierHTML(forPrint){
   });
   body += '</tbody></table>';
 
-  body += '<h2>3 · Kaplan-Meier survival curves</h2>';
+  /* 4. KM */
+  body += '<h2>4 · Kaplan-Meier survival curves</h2>';
   body += svgKM(T);
 
-  body += '<h2>4 · Hazard ratio forest plot</h2>';
+  /* 5. Forest */
+  body += '<h2>5 · Hazard ratio forest plot</h2>';
   body += svgForest(T);
 
-  body += '<h2>5 · O\'Brien-Fleming sequential boundaries</h2>';
+  /* 6. OBF */
+  body += '<h2>6 · O\'Brien-Fleming sequential boundaries</h2>';
   body += svgOBF(sum.bounds, sum.infoFrac, T);
   body += '<table><thead><tr><th>Look</th><th class="num">Information fraction</th><th class="num">Cumulative α</th><th class="num">Incremental α</th><th class="num">Boundary |Z|</th><th class="num">Nominal p</th></tr></thead><tbody>';
   sum.bounds.forEach(function(b){
@@ -1668,7 +2201,8 @@ function dossierHTML(forPrint){
   });
   body += '</tbody></table>';
 
-  body += '<h2>6 · Stratification balance</h2>';
+  /* 7. Stratification */
+  body += '<h2>7 · Stratification balance</h2>';
   body += '<div class="grid g2">';
   p.strata.forEach(function(f){
     body += '<div><h3>' + esc(f.name) + '</h3><table><thead><tr><th>Level</th><th class="num">Subjects</th><th class="num">Share</th></tr></thead><tbody>';
@@ -1680,7 +2214,8 @@ function dossierHTML(forPrint){
   });
   body += '</div>';
 
-  body += '<h2>7 · CTCAE ' + esc(p.safety.ctcae.replace(/[^0-9.]/g, '')) + ' safety matrix</h2>';
+  /* 8. Safety */
+  body += '<h2>8 · CTCAE ' + esc(p.safety.ctcae.replace(/[^0-9.]/g, '')) + ' safety matrix</h2>';
   body += '<table><thead><tr><th>Arm</th><th class="num">Grade 1</th><th class="num">Grade 2</th><th class="num">Grade 3</th><th class="num">Grade 4</th><th class="num">Grade 5</th><th class="num">Total</th><th class="num">Grade ≥3</th></tr></thead><tbody>';
   matrix.forEach(function(row){
     body += '<tr><td>' + esc(row.arm.code) + '</td>' +
@@ -1689,7 +2224,30 @@ function dossierHTML(forPrint){
   });
   body += '</tbody></table>';
 
-  body += '<h2>8 · Site registry</h2>';
+  /* 9. Consent registry */
+  body += '<h2>9 · Consent registry</h2>';
+  body += '<table><thead><tr><th>Consent ID</th><th>Subject</th><th>Form version</th><th>Status</th><th>Signed</th><th>Witness</th><th>Withdrawn</th></tr></thead><tbody>';
+  if(S.consents.length === 0){
+    body += '<tr><td colspan="7">No consent records.</td></tr>';
+  }
+  S.consents.slice(0, 200).forEach(function(c){
+    body += '<tr>' +
+      '<td class="mono">' + esc(c.id) + '</td>' +
+      '<td class="mono">' + esc(c.subjectId) + '</td>' +
+      '<td class="mono">' + esc(c.formVersion) + '</td>' +
+      '<td>' + consentBadge(c.status) + '</td>' +
+      '<td class="mono">' + esc((c.signedAt || '—').slice(0,10)) + '</td>' +
+      '<td>' + esc(c.witness || '—') + '</td>' +
+      '<td class="mono">' + esc((c.withdrawnAt || '—').slice(0,10)) + '</td>' +
+    '</tr>';
+  });
+  body += '</tbody></table>';
+  if(S.consents.length > 200){
+    body += '<div class="hint">Showing the first 200 of ' + S.consents.length + ' consent records.</div>';
+  }
+
+  /* 10. Sites */
+  body += '<h2>10 · Site registry</h2>';
   body += '<table><thead><tr><th>Site</th><th>Name</th><th>Country</th><th>Region</th><th>Activated</th><th class="num">Enrolled</th></tr></thead><tbody>';
   S.sites.forEach(function(s){
     const n = S.subjects.filter(function(x){ return x.site === s.id; }).length;
@@ -1698,7 +2256,8 @@ function dossierHTML(forPrint){
   });
   body += '</tbody></table>';
 
-  body += '<h2>9 · Governance audit trail</h2>';
+  /* 11. Audit */
+  body += '<h2>11 · Governance audit trail</h2>';
   body += '<table><thead><tr><th>Timestamp</th><th>Category</th><th>Action</th><th>Detail</th></tr></thead><tbody>';
   S.audit.slice(0, 120).forEach(function(a){
     body += '<tr><td class="mono">' + esc(a.ts.replace('T',' ').slice(0,19)) + '</td><td>' + esc(a.category) +
@@ -1726,7 +2285,8 @@ function exportHTML(){
   const html = dossierHTML(false);
   const blob = new Blob([html], {type: "text/html;charset=utf-8"});
   download(blob, "StrataTrial_" + S.protocol.id + "_dossier_" + today() + ".html");
-  audit("Export", "Standalone HTML dossier exported", "Sections: protocol, arms, KM, forest, OBF, stratification, safety, sites, audit");
+  audit("Export", "Standalone HTML dossier exported",
+    "Sections: protocol, design, arms, KM, forest, OBF, stratification, safety, consent, sites, audit");
   save();
   toast("Standalone HTML dossier exported", "ok");
 }
@@ -1773,11 +2333,12 @@ function exportPDF(){
    ========================================================= */
 const VIEWS = {
   protocol: viewProtocol,
-  random: viewRandom,
-  interim: viewInterim,
-  safety: viewSafety,
-  sites: viewSites,
-  audit: viewAudit
+  design:   viewDesign,
+  random:   viewRandom,
+  interim:  viewInterim,
+  safety:   viewSafety,
+  sites:    viewSites,
+  audit:    viewAudit
 };
 
 function render(){
@@ -1895,7 +2456,24 @@ function loadDemo(){
       response: response,
       time: time,
       event: event,
-      kit: null
+      kit: null,
+      consentVersion: "v1.0",
+      consentStatus: (i % 37 === 0) ? "withdrawn" : "signed",
+      designType: p.design.type
+    });
+
+    // Seed consent record for the subject
+    const withdrawn = (i % 37 === 0);
+    S.consents.push({
+      id: "C-" + String(S.consents.length + 1).padStart(4, "0"),
+      subjectId: subjectId,
+      formVersion: "v1.0",
+      status: withdrawn ? "withdrawn" : "signed",
+      signedAt: new Date(date.getTime() - 3*86400000).toISOString(),
+      witness: "Dr " + ["A. Patel","B. Chen","C. Rossi","D. Okafor"][i % 4],
+      withdrawnAt: withdrawn ? new Date(date.getTime() + 20*86400000).toISOString() : null,
+      withdrawalReason: withdrawn ? "Participant relocated" : "",
+      capacity: true
     });
 
     const aeCount = Math.floor(rnd() * 3.2);
@@ -1923,6 +2501,7 @@ function loadDemo(){
     }
   }
 
+  audit("Consent", "Demo consent registry seeded", S.consents.length + " consent records including withdrawals");
   audit("Safety", "CTCAE v5.0 safety dataset seeded", S.aes.length + " adverse events across " + p.arms.length + " arms");
   audit("Randomization", "Cohort seeded", S.subjects.length + " randomized subjects across all strata");
 
@@ -1944,11 +2523,36 @@ function loadDemo(){
     if(!Array.isArray(S.sites)) S.sites = [];
     if(!Array.isArray(S.kits)) S.kits = [];
     if(!Array.isArray(S.audit)) S.audit = [];
+    if(!Array.isArray(S.consents)) S.consents = [];
+    if(!Array.isArray(S.consentForms)) S.consentForms = [];
+    if(!S.protocol.design){
+      S.protocol.design = {
+        type:"prospective",
+        followUpDays:180,
+        irbRef:"EC-2025-0114",
+        consentRequired:true,
+        consentModel:"Written informed consent (IRB-approved, versioned)",
+        retrospectiveSource:"",
+        retrospectiveIndexEvent:"",
+        dataCutoff:null
+      };
+    }
+    if(S.consentForms.length === 0){
+      S.consentForms.push({
+        id:"CF-1",
+        version:"v1.0",
+        title:"Main Study Informed Consent Form",
+        approvedAt:"2025-01-10",
+        approvedBy:"EC-2025-0114",
+        active:true,
+        sections: defaultConsentSections()
+      });
+    }
   } else {
     S = blankState();
     S.kits = seedKits();
     audit("System", "Workspace initialised",
-      "Local browser storage backend (cloud sync declined). All protocols, cohorts, adverse events and audit trails persist locally.");
+      "Local browser storage backend (cloud sync declined). All protocols, cohorts, adverse events, consent records and audit trails persist locally.");
     save();
   }
 
@@ -1968,7 +2572,7 @@ function loadDemo(){
   $("#btnDemo").onclick = function(){
     modal({
       title: "Load demo dataset?",
-      desc: "This replaces the current workspace with a seeded 176-subject simulation. Existing local data will be overwritten.",
+      desc: "This replaces the current workspace with a seeded 176-subject simulation, including consent records. Existing local data will be overwritten.",
       fields: [],
       okLabel: "Load demo",
       onOk: loadDemo
@@ -1978,7 +2582,7 @@ function loadDemo(){
   $("#btnReset").onclick = function(){
     modal({
       title: "Reset workspace?",
-      desc: "All protocols, randomized subjects, adverse events, kits and audit entries will be permanently removed from browser storage.",
+      desc: "All protocols, randomized subjects, adverse events, consent records, kits and audit entries will be permanently removed from browser storage.",
       fields: [],
       okLabel: "Reset everything",
       onOk: function(){
